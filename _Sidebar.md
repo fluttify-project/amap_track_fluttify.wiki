@@ -2,11 +2,11 @@
 - [Home](https://github.com/fluttify-project/amap_track_fluttify/wiki)
 ## 接口使用
 - [初始化](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96)
-- [开始轨迹上报](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%9C%B0%E5%9B%BE)
-- [上报到指定轨迹](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%9A%E4%BD%8D)
-- [查询终端实时位置](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E6%B7%BB%E5%8A%A0%E8%A6%86%E7%9B%96%E7%89%A9)
-- [查询终端行驶里程](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E8%AE%BE%E7%BD%AE%E5%9C%B0%E5%9B%BE%E4%B8%AD%E5%BF%83%E7%82%B9)
-- [查询终端历史轨迹](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E6%98%BE%E7%A4%BA%E6%89%80%E6%9C%89%E7%9A%84%E8%A6%86%E7%9B%96%E7%89%A9)
+- [开始轨迹上报](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E5%BC%80%E5%A7%8B%E8%BD%A8%E8%BF%B9%E4%B8%8A%E6%8A%A5)
+- [上报到指定轨迹](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E4%B8%8A%E6%8A%A5%E5%88%B0%E6%8C%87%E5%AE%9A%E8%BD%A8%E8%BF%B9)
+- [查询终端实时位置](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E6%9F%A5%E8%AF%A2%E7%BB%88%E7%AB%AF%E5%AE%9E%E6%97%B6%E4%BD%8D%E7%BD%AE)
+- [查询终端行驶里程](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E6%9F%A5%E8%AF%A2%E7%BB%88%E7%AB%AF%E8%A1%8C%E9%A9%B6%E9%87%8C%E7%A8%8B)
+- [查询终端历史轨迹](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E6%9F%A5%E8%AF%A2%E7%BB%88%E7%AB%AF%E5%8E%86%E5%8F%B2%E8%BD%A8%E8%BF%B9)
 ## 常见问题
 - [Android](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - [iOS](https://github.com/fluttify-project/amap_track_fluttify/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
